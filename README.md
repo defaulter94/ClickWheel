@@ -2,7 +2,7 @@
 
 ### Spin. Tap. Play — ClickWheel is here for Android! 🚀
 
-**ClickWheel v3.5 is live!** Download the APK, install it in seconds, and experience ClickWheel on your Android device — no store, no waiting, just grab it and go.
+**ClickWheel v3.6 is live!** Download the APK, install it in seconds, and experience ClickWheel on your Android device — no store, no waiting, just grab it and go.
 
 > ⭐ **Love what you see? Star this repo** to support the project and help more people discover ClickWheel!
 
@@ -10,7 +10,7 @@
 
 - 📱 **Ready-to-install Android APK** — direct download from GitHub Releases
 - ⚡ **Fast, simple setup** — download, open, install, done
-- 🆕 **Latest version v3.5** — the newest ClickWheel release
+- 🆕 **Latest version v3.6** — the newest ClickWheel release
 - 🔓 **Free and open to try** — share it with your friends
 
 ## 📸 Screenshots
@@ -19,13 +19,13 @@
 
 ## ⬇️ Download Now
 
-### 👉 [Download ClickWheel v3.5](https://github.com/MRKESHAv1/ClickWheel/releases/tag/v3.5)
+### 👉 [Download ClickWheel v3.6](https://github.com/defaulter94/ClickWheel/releases/download/v3.6/ClickWheel.apk)
 
-Grab `ClickWheel.apk` from the v3.5 release and install it today.
+Grab `ClickWheel.apk` from the v3.6 release and install it today.
 
 ## 📲 Installation
 
-1. Download `ClickWheel.apk` from the [Releases page](https://github.com/MRKESHAv1/ClickWheel/releases).
+1. Download `ClickWheel.apk` from the [Releases page](https://github.com/defaulter94/ClickWheel/releases).
 2. Open the APK on your Android device.
 3. Allow installation if Android asks, then tap Install.
 4. Open ClickWheel and enjoy! 🎉
