@@ -15,7 +15,7 @@
 
 ## 📸 Screenshots
 
-Screenshots of the ClickWheel experience will be showcased here — check back for a visual tour of the app in action!
+<p align="center"><img src="screenshots/screenshot_1_menu.png" width="180" alt="Menu"> <img src="screenshots/screenshot_2_now_playing.png" width="180" alt="Now Playing"> <img src="screenshots/screenshot_3_lyrics.png" width="180" alt="Lyrics"></p><p align="center"><img src="screenshots/screenshot_4_themes.png" width="180" alt="Themes"> <img src="screenshots/screenshot_5_classic.png" width="180" alt="Classic"> <img src="screenshots/screenshot_6_neon.png" width="180" alt="Neon"></p>
 
 ## ⬇️ Download Now
 
